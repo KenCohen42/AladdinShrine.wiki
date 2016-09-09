@@ -1,7 +1,7 @@
 # Welcome to the AladdinShrine wiki!
 
-## Fraternal
+## [Fraternal](https://github.com/KenCohen42/AladdinShrine/wiki/Fraternal)
 
-## Business
+## [Business](https://github.com/KenCohen42/AladdinShrine/wiki/Business)
 
 
